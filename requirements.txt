@@ -1,0 +1,5 @@
+dronekit
+opencv-python
+numpy
+matplotlib
+paho-mqtt
